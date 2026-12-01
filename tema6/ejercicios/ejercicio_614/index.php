@@ -48,7 +48,7 @@ echo "
 <body>
 
 <h1>Ejercicio 611 - Evaluable</h1>
-<a href='611.html'>Añadir Usuario</a>
+<a href='614.php'>Añadir Usuario</a>
 
 <h2>Mostrar todos los usuarios</h2>
 
