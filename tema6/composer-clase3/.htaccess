@@ -1,0 +1,5 @@
+# Todo lo que no sea un archivo o carpeta real se envía al controlador frontal.
+RewriteEngine On
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ index.php [L]

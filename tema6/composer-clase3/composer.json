@@ -1,0 +1,16 @@
+{
+    "name": "alumno/mvc-tienda",
+    "description": "Tienda con patrón MVC, PDO y autoload PSR-4",
+    "type": "project",
+    "require": {
+        "php": ">=8.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        },
+        "files": [
+            "src/vistas/ayudantes.php"
+        ]
+    }
+}
