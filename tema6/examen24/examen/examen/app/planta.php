@@ -32,8 +32,8 @@ class Planta{
     public function getPeligro():bool{
         return $this->peligro;
     }
-    public function setPeligro():bool{
-        
+    public function setPeligro(bool $peligro){
+        $this->peligro=$peligro;
     }
 
 

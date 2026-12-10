@@ -9,7 +9,7 @@ if($accion === 'actualizarEstado'){
     $id = $_GET['id'];
     $nuevoEstado = $_GET['nuevoEstado'] ?? null;
         if($nuevoEstado){
-            $sqlUPDATE = "UPDATE plantas set nombre = :nombre where id = :id";
+            $sqlUPDATE = "UPDATE plantas set peligro :peligro where id = :id";
             $consulta = $conexion->prepare($sqlUPDATE);
             $consulta->execute([":nombre" => $nuevoEstado, ":id" => $id]);
         } else {
