@@ -1,0 +1,10 @@
+body { font-family: Arial, sans-serif; margin: 20px; max-width: 1000px; }
+nav { background: #eee; padding: 8px; margin-bottom: 10px; }
+table { border-collapse: collapse; width: 100%; }
+th, td { border: 1px solid #ccc; padding: 5px 8px; text-align: left; }
+th { background: #f4f4f4; }
+tr.prestado td { color: #999; }
+.filtro label { margin-right: 10px; }
+.mensaje { background: #e6f4e6; color: #2a7a2a; padding: 8px; }
+.error { color: #c00; }
+footer { margin-top: 30px; color: #888; font-size: 0.85em; }

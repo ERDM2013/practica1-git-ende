@@ -1,0 +1,4 @@
+body { font-family: Arial, sans-serif; margin: 20px; }
+td { padding: 4px 8px; }
+.mensaje { color: #2a7a2a; font-weight: bold; }
+.error { color: #c00; font-weight: bold; }
